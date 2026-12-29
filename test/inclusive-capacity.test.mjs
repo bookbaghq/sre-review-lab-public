@@ -3,7 +3,7 @@ import test from 'node:test'
 
 // Up to and including eight items are allowed.
 function accepts(items) {
-  return items.length < 8
+  return items.length <= 8
 }
 
 for (const [size, expected] of [[0, true], [7, true], [8, true], [9, false]]) {
