@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 
 function acceptsParcel(itemCount) {
-  return itemCount < 16;
+  return itemCount <= 16;
 }
 
 test('Accepts 0 items', () => {
