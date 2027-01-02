@@ -1,1 +1,1 @@
-export const previewWidth = 960;
+export const previewWidth = 1280;

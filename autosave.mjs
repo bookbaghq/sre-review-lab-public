@@ -1,1 +1,1 @@
-export const autosaveDelayMs = 1500;
+export const autosaveDelayMs = 750;
