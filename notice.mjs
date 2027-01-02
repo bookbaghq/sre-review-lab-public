@@ -1,1 +1,1 @@
-export const noticeDurationMs = 3000;
+export const noticeDurationMs = 6500;
