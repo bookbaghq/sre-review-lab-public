@@ -1,1 +1,1 @@
-export const digestDelayMs = 2200;
+export const digestDelayMs = 4800;
